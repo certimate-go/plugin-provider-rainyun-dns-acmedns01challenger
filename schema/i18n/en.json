@@ -1,0 +1,4 @@
+{
+  "plugin.rainyun-dns.name": "Rain Yun",
+  "plugin.rainyun-dns.description": "ACME DNS-01 via Rain Yun."
+}

@@ -1,0 +1,4 @@
+{
+  "plugin.rainyun-dns.name": "雨云",
+  "plugin.rainyun-dns.description": "通过 雨云 完成 ACME DNS-01 验证。"
+}
