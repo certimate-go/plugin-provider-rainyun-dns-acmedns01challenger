@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "rainyun",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.rainyun-dns.access.apiKey.label",
+        "placeholderKey": "plugin.rainyun-dns.access.apiKey.placeholder",
+        "tooltipKey": "plugin.rainyun-dns.access.apiKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      }
+    ]
+  }
+}
