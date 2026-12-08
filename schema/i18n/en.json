@@ -1,4 +1,8 @@
 {
   "plugin.rainyun-dns.name": "Rain Yun",
-  "plugin.rainyun-dns.description": "ACME DNS-01 via Rain Yun."
+  "plugin.rainyun-dns.description": "ACME DNS-01 via Rain Yun.",
+  "plugin.rainyun-dns.access.name": "Rain Yun",
+  "plugin.rainyun-dns.access.apiKey.label": "Rain Yun API key",
+  "plugin.rainyun-dns.access.apiKey.placeholder": "Please enter Rain Yun API key",
+  "plugin.rainyun-dns.access.apiKey.tooltip": "For more information, see <a href=\"https://app.rainyun.com/account/settings/api-key\" target=\"_blank\">https://app.rainyun.com/account/settings/api-key</a>"
 }

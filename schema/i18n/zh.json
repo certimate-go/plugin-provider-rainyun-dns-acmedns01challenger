@@ -1,4 +1,8 @@
 {
   "plugin.rainyun-dns.name": "雨云",
-  "plugin.rainyun-dns.description": "通过 雨云 完成 ACME DNS-01 验证。"
+  "plugin.rainyun-dns.description": "通过 雨云 完成 ACME DNS-01 验证。",
+  "plugin.rainyun-dns.access.name": "雨云",
+  "plugin.rainyun-dns.access.apiKey.label": "雨云 API 密钥",
+  "plugin.rainyun-dns.access.apiKey.placeholder": "请输入雨云 API 密钥",
+  "plugin.rainyun-dns.access.apiKey.tooltip": "这是什么？请参阅 <a href=\"https://app.rainyun.com/account/settings/api-key\" target=\"_blank\">https://app.rainyun.com/account/settings/api-key</a>"
 }
